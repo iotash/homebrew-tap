@@ -1,25 +1,25 @@
 class Iota < Formula
   desc "An agent CLI for the terminal"
   homepage "https://iota.sh"
-  version "0.17.0"
+  version "0.18.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iotash/iota/releases/download/v0.17.0/iota-aarch64-apple-darwin.tar.xz"
-      sha256 "b92eb6ae833b8dea2e306be3126dba13e9dabf7d9e5f487dddc29b1a33615f63"
+      url "https://github.com/iotash/iota/releases/download/v0.18.0/iota-aarch64-apple-darwin.tar.xz"
+      sha256 "d92b25efd17ac6dc3addc6e217b6a326eea7b76023ce3370935ea4f2b6f200e6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iotash/iota/releases/download/v0.17.0/iota-x86_64-apple-darwin.tar.xz"
-      sha256 "282ac8298590e030ca9e6510e9849892eacc28ffd0f183a488c094520fc89a97"
+      url "https://github.com/iotash/iota/releases/download/v0.18.0/iota-x86_64-apple-darwin.tar.xz"
+      sha256 "14cfd133dac370cb81b4adde986144de9448be20a817aa579b5754150a4c2a86"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iotash/iota/releases/download/v0.17.0/iota-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9c78af93f0dcaca2b03e30a9dbd379cc8e87ac89846c1f3aff6b537276e9416c"
+      url "https://github.com/iotash/iota/releases/download/v0.18.0/iota-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5dd82c575de26547ba70a6102083d81ba025bdc72ef32f5cfcc7e13c2b4d6e1b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iotash/iota/releases/download/v0.17.0/iota-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6d869f78ad38b450c0f88e1adc99e9b9a6e603631a8d4bcc5e8e89c5804ec822"
+      url "https://github.com/iotash/iota/releases/download/v0.18.0/iota-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9c5591bef2bd5c8576e253cbbbed92f5181df211890030e32d66a51794c24282"
     end
   end
   license "MIT"
